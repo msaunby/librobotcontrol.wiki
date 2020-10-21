@@ -6,6 +6,11 @@
 
 When using 'ssh' with the provided image, the username is 'debian' and the password is 'temppwd'.
 
+
+### Configure WiFi
+
+<https://www.fis.gatech.edu/how-to-configure-bbw-wifi/>
+
 ### Ubuntu
 
 ```sh
