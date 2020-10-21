@@ -5,3 +5,9 @@
 ### SSH
 
 When using 'ssh' with the provided image, the username is 'debian' and the password is 'temppwd'.
+
+### Ubuntu
+
+```sh
+nm-connection-editor
+```
