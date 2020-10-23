@@ -47,5 +47,13 @@ default username:password is [debian:temppwd]
 
 
 ```
+ebian@beaglebone:~$ lsb_release -a
+No LSB modules are available.
+Distributor ID:	Debian
+Description:	Debian GNU/Linux 8.11 (jessie)
+Release:	8.11
+Codename:	jessie
+debian@beaglebone:~$
+```
 
 
