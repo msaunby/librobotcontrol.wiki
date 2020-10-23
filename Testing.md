@@ -56,4 +56,8 @@ Codename:	jessie
 debian@beaglebone:~$
 ```
 
+## Flashing
+
+<https://elinux.org/Beagleboard:BeagleBoneBlack_Debian#Flashing_eMMC>
+
 
